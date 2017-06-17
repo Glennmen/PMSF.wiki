@@ -1,0 +1,3 @@
+* Currently Monocle database is missing a lot of columns that would be needed for query optimisation. Because of this data usage and load time will be higher than when using a RocketMap database. I hope Noctem will improve the Monocle database so I can do better query optimization.
+* Monocle doesn't keep track of lured pokestops.
+* Monocle doesn't scan for gym details, but this should be added very soon.
