@@ -19,7 +19,12 @@ date.timezone=Europe/Brussels
 ```
 Restart your webserver.
 ## Nginx
-Add the rewrite rules from nginx.conf to your server block
+Add the rewrite rules from nginx.example.conf to your server block
+```
+rewrite ^/raw_data$ /raw_data.php?$1 last;
+rewrite ^/gym_data$ /gym_data.php?$1 last;
+rewrite ^/(.*)map.common.js$ /static/js/map.common.php last;
+```
 ### Example Config
 1. Replace DOMAINNAME with your domain (ex. github.com)
 2. Replace /PATH/TO/PMSF to the location where your PMSF is installed (ex. /var/www/pmsf) _2 times_
