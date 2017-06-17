@@ -13,7 +13,7 @@ Navigate to your Web Host and `git clone https://github.com/Glennmen/PMSF.git`
 ## Setup config.php
 Go to the config file wiki page for more info: [Config file](https://github.com/Glennmen/PMSF/wiki/Config-file)
 ## Php.ini
-Change the default timezone:
+Change default timezone to your local time zone in this format:
 ```php
 date.timezone=Europe/Brussels
 ```
