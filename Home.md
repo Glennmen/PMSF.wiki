@@ -10,3 +10,5 @@ Welcome to the PMSF wiki!
 Download the Source Zip and Extract the Files to your Web Host
 ### Install via Git
 Navigate to your Web Host and `git clone https://github.com/Glennmen/PMSF.git`
+## Setup config.php
+Go to the config file wiki page for more info: [Config file](https://github.com/Glennmen/PMSF/wiki/Config-file)
