@@ -1,10 +1,16 @@
 Welcome to the PMSF wiki!
 # Getting Started
 ## Install php
-### MySQL/MariaDB
+### CentOS
+#### MySQL/MariaDB
 `yum -y install php php-mysql php-fpm`
-### PostgreSQL
+#### PostgreSQL
 `yum -y install php php-pgsql php-fpm`
+### Ubuntu
+#### MySQL/MariaDB
+`apt-get -y install php php-mysql php-fpm`
+#### PostgreSQL
+`apt-get -y install php php-pgsql php-fpm`
 ## Get project code
 ### Install via ZIP
 Download the Source Zip and Extract the Files to your Web Host
@@ -13,6 +19,8 @@ Navigate to your Web Host and `git clone https://github.com/Glennmen/PMSF.git`
 ## Setup config.php
 Go to the config file wiki page for more info: [Config file](https://github.com/Glennmen/PMSF/wiki/Config-file)
 ## Php.ini
+* [How to find your php.ini file.](https://www.ostraining.com/blog/coding/phpini-file/)
+
 Change default timezone to your local time zone in this format:
 ```php
 date.timezone=Europe/Brussels
@@ -85,4 +93,7 @@ server {
 }
 ```
 ## More info
+### CentOS
 https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-on-centos-7
+### Ubuntu
+https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-16-04
