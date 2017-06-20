@@ -1,5 +1,11 @@
 Welcome to the PMSF wiki!
 # Getting Started
+## Overview
+* [[Install php|home#install-php]]
+* [[Get Project code|home#get-project-code]]
+* [[Php.ini|home#phpini]]
+* [[Nginx|home#nginx]]
+* [[More info|home#more-info]]
 ## Install php
 ### CentOS
 #### MySQL/MariaDB
@@ -17,7 +23,7 @@ Download the Source Zip and Extract the Files to your Web Host
 ### Install via Git
 Navigate to your Web Host and `git clone https://github.com/Glennmen/PMSF.git`
 ## Setup config.php
-Go to the config file wiki page for more info: [Config file](https://github.com/Glennmen/PMSF/wiki/Config-file)
+Go to the config file wiki page for more info: [[Config file|config-file]]
 ## Php.ini
 * [How to find your php.ini file.](https://www.ostraining.com/blog/coding/phpini-file/)
 
