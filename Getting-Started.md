@@ -1,11 +1,13 @@
-Welcome to the PMSF wiki!
-# Getting Started
-## Overview
-* [[Install php|home#install-php]]
-* [[Get Project code|home#get-project-code]]
-* [[Php.ini|home#phpini]]
-* [[Nginx|home#nginx]]
-* [[More info|home#more-info]]
+## Contents
+* [[Install php|getting-started#install-php]]
+* [[Php.ini|getting-started#phpini]]
+* [[Nginx|getting-started#nginx]]
+* [[Apache|getting-started#apache]]
+* [[Get Project Code|getting-started#get-project-code]]
+* [[Setup Config.php|getting-started#setup-configphp]]
+* [[Build Static Files|getting-started#build-static-files]]
+* [[Updating PMSF|getting-started#updating-pmsf]]
+* [[More Info|getting-started#more-info]]
 ## Install php
 ### CentOS
 #### MySQL/MariaDB
@@ -17,13 +19,6 @@ Welcome to the PMSF wiki!
 `apt-get -y install php php-mysql php-fpm`
 #### PostgreSQL
 `apt-get -y install php php-pgsql php-fpm`
-## Get project code
-### Install via ZIP
-Download the Source Zip and Extract the Files to your Web Host
-### Install via Git
-Navigate to your Web Host and `git clone https://github.com/Glennmen/PMSF.git`
-## Setup config.php
-Go to the config file wiki page for more info: [[Config file|config-file]]
 ## Php.ini
 * [How to find your php.ini file.](https://www.ostraining.com/blog/coding/phpini-file/)
 
@@ -33,72 +28,58 @@ date.timezone=Europe/Brussels
 ```
 Restart your webserver.
 ## Nginx
-Add the rewrite rules from nginx.example.conf to your server block
+Setup Nginx: [[Nginx|nginx]]
+
+**Use Nginx or Apache, not both**
+## Apache
+Make sure you have `mod_rewrite` enabled, [how to check if enabled](https://stackoverflow.com/a/14294970/7446162)
+
+Make sure you AllowOverride in your apache config file, [how to check](https://stackoverflow.com/a/22526144/7446162)
+
+**Use Nginx or Apache, not both**
+## Get Project Code
+### Install via ZIP
+Download the Source Zip and Extract the Files to your Web Host
+### Install via Git
+Navigate to your Web Host and `git clone https://github.com/Glennmen/PMSF.git`
+## Setup Config.php
+Creat a config.php file in the config folder, look at example.config.php for all the settings.
+
+Go to the config file wiki page for more info: [[Config file|config-file]]
+## Build Static Files
+In order to run from a git clone, you must compile the front-end assets with node. Make sure you have node installed for your platform:
+ * [Windows/OSX](https://nodejs.org/en/download/) (Click the Windows or Macintosh Installer respectively)
+ * Linux - refer to the [package installation](https://nodejs.org/en/download/package-manager/) for your flavor of OS
+
+Once node/npm is installed, open a command window and validation your install:
+```bash
+node --version
+npm --version
 ```
-rewrite ^/raw_data$ /raw_data.php?$1 last;
-rewrite ^/gym_data$ /gym_data.php?$1 last;
-rewrite ^/(.*)map.common.js$ /static/js/map.common.php last;
+The output should look something like:
+```bash
+$ node --version
+v4.7.0
+$ npm --version
+3.8.9
 ```
-### Example Config
-1. Replace DOMAINNAME with your domain (ex. github.com)
-2. Replace /PATH/TO/PMSF to the location where your PMSF is installed (ex. /var/www/pmsf) _2 times_
-3. Restart Nginx
+Once node/npm is installed, you can install the node dependencies and build the front-end assets:
+```bash
+npm install
+
+# The assets should automatically build (you'd see something about "grunt build")
+# If that doesn't happen, you can directly run the build process:
+npm run build
 ```
-server {
-    listen       80;
-    server_name  DOMAINNAME;
+## Updating PMSF
+Because PMSF is being actively updated it is often needed to update your frontend.
 
-    rewrite ^/raw_data$ /raw_data.php?$1 last;
-    rewrite ^/gym_data$ /gym_data.php?$1 last;
-    rewrite ^/(.*)map.common.js$ /static/js/map.common.php last;
-  
-    #charset koi8-r;
-
-    error_log  /var/log/nginx/error.log warn;
-
-    #access_log  logs/host.access.log  main;
-
-    location / {
-    include /etc/nginx/mime.types;
-        root   /PATH/TO/PMSF;
-        index  index.php index.html index.htm;
-    }
-
-    error_page  404              /404.html;
-    location = /404.html {
-        root   /usr/share/nginx/html;
-    }
-
-    # redirect server error pages to the static page /50x.html
-    #
-
-
-    # proxy the PHP scripts to Apache listening on 127.0.0.1:80
-    #
-    #location ~ \.php$ {
-    #    proxy_pass   http://127.0.0.1;
-    #}
-
-    # pass the PHP scripts to FastCGI server listening on 127.0.0.1:9000
-    #
-    location ~ \.php$ {
-        root           /PATH/TO/PMSF;
-        try_files $uri =404;
-        fastcgi_pass   unix:/var/run/php-main.socket;
-        fastcgi_index  index.php;
-        fastcgi_param  SCRIPT_FILENAME  $document_root$fastcgi_script_name;
-        include        fastcgi_params;
-    }
-
-    # deny access to .htaccess files, if Apache's document root
-    # concurs with nginx's one
-    #
-    location ~ /\.ht {
-        deny  all;
-    }
-}
+You can update with only 2 commands:
+```bash
+git pull
+npm run build
 ```
-## More info
+## More Info
 ### CentOS
 https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-on-centos-7
 ### Ubuntu
