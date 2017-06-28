@@ -1,5 +1,6 @@
 * [Home](https://github.com/Glennmen/PMSF/wiki)
 * [Getting Started](https://github.com/Glennmen/PMSF/wiki/Getting-Started)
 * [Config File](https://github.com/Glennmen/PMSF/wiki/Config-file)
+* [Nginx](https://github.com/Glennmen/PMSF/wiki/Nginx)
 * [Limitations](https://github.com/Glennmen/PMSF/wiki/Limitations)
 * [ToDo](https://github.com/Glennmen/PMSF/wiki/ToDo)
