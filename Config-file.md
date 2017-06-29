@@ -37,6 +37,11 @@ Add your Google maps api key here.
 ```php
 $gmapsKey = "";
 ```
+### Google Analytics Tracking ID
+Add your Google Analytics Tracking ID here, leave "" if you don't use Google Analytics.
+```php
+$gAnalyticsId = ""; 
+```
 ## Frontend Settings
 ### Marker Settings
 With these settings you can choose what the default values will be when a user loads your map for the first time.
