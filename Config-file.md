@@ -71,6 +71,13 @@ $enableGyms = 'false';
 $noGymSidebar = false;
 $gymSidebar = 'true';
 ```
+* Raids
+    * Enable/disable if raid option should be visible on the frontend.
+    * Enable/disable if raid option should get loaded on first visit.
+```php
+$noRaids = false;
+$enableRaids = 'false';
+```
 * Pokestops
     * Enable/disable if pokestop option should be visible on the frontend.
     * Enable/disable if pokestops should get loaded on first visit.
