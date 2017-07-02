@@ -157,6 +157,13 @@ $notifyRarity = '[]';
 $noNotifyIv = false;
 $notifyIv = '""';
 ```
+* Notify Raid
+    * Enable/disable if notify raid option should be visable on frontend.
+    * Default setting for notify raid. 0 to disable.
+```php
+$noNotifyRaid = false;
+$notifyRaid = 5;
+```
 * Notify Sound
     * Enable/disable if notify sound option should be visable on frontend.
     * Enable/disable notify sound default setting.
