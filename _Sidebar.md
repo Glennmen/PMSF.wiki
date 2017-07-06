@@ -4,3 +4,4 @@
 * [Nginx](https://github.com/Glennmen/PMSF/wiki/Nginx)
 * [Limitations](https://github.com/Glennmen/PMSF/wiki/Limitations)
 * [ToDo](https://github.com/Glennmen/PMSF/wiki/ToDo)
+* [Donate](https://github.com/Glennmen/PMSF/wiki/Donate)
