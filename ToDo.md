@@ -1,5 +1,5 @@
 * Change filter/notification select Pokemon system, to make it more mobile friendly
-* Export/import settings
+* ~~Export/import settings~~
 * Add stats page
 * Improve translations (full frontend translation)
 * Scan area boundaries on map
