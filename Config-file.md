@@ -43,10 +43,15 @@ Add your Google Analytics Tracking ID here, leave "" if you don't use Google Ana
 $gAnalyticsId = ""; 
 ```
 ### Piwik Analytics
-Add your Piwik Analytics info here, leave "" if your don't use Piwik Analytics.
+Add your Piwik Analytics info here, leave "" if you don't use Piwik Analytics.
 ```php
 $piwikUrl = "";
 $piwikSiteId = "";
+```
+### PayPal
+Add your PayPal donation url here, leave "" if you don't use PayPal donation.
+```php
+$paypalUrl = "";
 ```
 ## Frontend Settings
 ### Marker Settings
