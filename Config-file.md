@@ -42,6 +42,12 @@ Add your Google Analytics Tracking ID here, leave "" if you don't use Google Ana
 ```php
 $gAnalyticsId = ""; 
 ```
+### Piwik Analytics
+Add your Piwik Analytics info here, leave "" if your don't use Piwik Analytics.
+```php
+$piwikUrl = "";
+$piwikSiteId = "";
+```
 ## Frontend Settings
 ### Marker Settings
 With these settings you can choose what the default values will be when a user loads your map for the first time.
