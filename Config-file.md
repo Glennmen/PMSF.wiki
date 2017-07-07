@@ -125,62 +125,69 @@ $enableRanges = 'false';
 ```
 ### Location & Search Settings
 * Search Location
-    * Enable/disable if change location option should be visable on frontend.
+    * Enable/disable if change location option should be visible on frontend.
 ```php
 $noSearchLocation = false;
 ```
 * Start Map at My Location
-    * Enable/disable if start map at my location option should be visable on frontend.
+    * Enable/disable if start map at my location option should be visible on frontend.
     * Enable/disable start map at my location default setting.
 ```php
 $noStartMe = false;
 $enableStartMe = 'false';
 ```
 * Start Map at Last Location
-    * Enable/disable if start map at last location option should be visable on frontend.
+    * Enable/disable if start map at last location option should be visible on frontend.
     * Enable/disable start map at last location default setting.
 ```php
 $noStartLast = false;
 $enableStartLast = 'false';
 ```
 * Follow Me
-    * Enable/disable if follow me option should be visable on frontend.
+    * Enable/disable if follow me option should be visible on frontend.
     * Enable/disable follow me default setting.
 ```php
 $noFollowMe = false;
 $enableFollowMe = 'false';
 ```
+* Spawn Area
+    * Enable/disable if spawn area option should be visible on frontend.
+    * Enable/disable spawn area default setting.
+```php
+$noSpawnArea = false;
+$enableSpawnArea = 'false';
+```
 ### Notification Settings
 * Notify Pokemon
-    * Enable/disable if notify pokemon option should be visable on frontend.
+    * Enable/disable if notify pokemon option should be visible on frontend.
     * Default setting for notify pokemon. [] for empty.
 ```php
 $noNotifyPokemon = false;
 $notifyPokemon = '[201]';
 ```
 * Notify Rarity
-    * Enable/disable if notify rarity option should be visable on frontend.
+    * Enable/disable if notify rarity option should be visible on frontend.
     * Default setting for notify rarity. [] for empty. ["Common", "Uncommon", "Rare", "Very Rare", "Ultra Rare"]
 ```php
 $noNotifyRarity = false;
 $notifyRarity = '[]';
 ```
 * Notify IV
-    * Enable/disable if notify IV option should be visable on frontend.
+    * Enable/disable if notify IV option should be visible on frontend.
     * Default setting for notify IV. '""' for empty.
 ```php
 $noNotifyIv = false;
 $notifyIv = '""';
 ```
 * Notify Raid
-    * Enable/disable if notify raid option should be visable on frontend.
+    * Enable/disable if notify raid option should be visible on frontend.
     * Default setting for notify raid. 0 to disable.
 ```php
 $noNotifyRaid = false;
 $notifyRaid = 5;
 ```
 * Notify Sound
-    * Enable/disable if notify sound option should be visable on frontend.
+    * Enable/disable if notify sound option should be visible on frontend.
     * Enable/disable notify sound default setting.
 ```php
 $noNotifySound = false;
@@ -188,35 +195,35 @@ $notifySound = 'false';
 ```
 ### Style Settings
 * Map Style
-    * Enable/disable if map style option should be visable on frontend.
+    * Enable/disable if map style option should be visible on frontend.
     * Default setting for map style. roadmap, satellite, hybrid, nolabels_style, dark_style, style_light2, style_pgo, dark_style_nl, style_pgo_day, style_pgo_night, style_pgo_dynamic
 ```php
 $noMapStyle = false;
 $mapStyle = 'style_pgo_dynamic';
 ```
 * Icon Style
-    * Enable/disable if icon style option should be visable on frontend.
+    * Enable/disable if icon style option should be visible on frontend.
     * Default setting for icon style. normal, monoclelow, monoclehq, shiny, shinyback
 ```php
 $noIcons = false;
 $icons = 'monoclehq'; 
 ```
 * Icon Size
-    * Enable/disable if icon size option should be visable on frontend.
+    * Enable/disable if icon size option should be visible on frontend.
     * Default setting for icon size. -8, 0, 10, 20
 ```php
 $noIconSize = false;
 $iconSize = 0;
 ```
 * Gym Style
-    * Enable/disable if gym style option should be visable on frontend.
+    * Enable/disable if gym style option should be visible on frontend.
     * Default setting for gym style. ingame, shield
 ```php
 $noGymStyle = false;
 $gymStyle = 'ingame'; 
 ```
 * Location Marker Style
-    * Enable/disable if location marker style option should be visable on frontend.
+    * Enable/disable if location marker style option should be visible on frontend.
     * Default setting for location marker style. none, google, red, red_animated, blue, blue_animated, yellow, yellow_animated, pokesition, pokeball
 ```php
 $noLocationStyle = false;
