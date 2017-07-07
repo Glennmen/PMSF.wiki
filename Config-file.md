@@ -85,9 +85,13 @@ $gymSidebar = 'true';
 * Raids
     * Enable/disable if raid option should be visible on the frontend.
     * Enable/disable if raid option should get loaded on first visit.
+    * Set minimum raid level.
+    * Set maximum raid level.
 ```php
 $noRaids = false;
 $enableRaids = 'false';
+$minRaidLevel = 1;
+$maxRaidLevel = 5;
 ```
 * Pokestops
     * Enable/disable if pokestop option should be visible on the frontend.
