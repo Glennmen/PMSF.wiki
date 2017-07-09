@@ -85,11 +85,13 @@ $gymSidebar = 'true';
 * Raids
     * Enable/disable if raid option should be visible on the frontend.
     * Enable/disable if raid option should get loaded on first visit.
+    * Enable/disable if only active raids should be shown on first visit.
     * Set minimum raid level.
     * Set maximum raid level.
 ```php
 $noRaids = false;
 $enableRaids = 'false';
+$activeRaids = 'false';
 $minRaidLevel = 1;
 $maxRaidLevel = 5;
 ```
