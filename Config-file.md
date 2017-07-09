@@ -59,9 +59,11 @@ With these settings you can choose what the default values will be when a user l
 * Pokemon
     * Enable/disable if pokemon option should be visible on the frontend.
     * Enable/disable if pokemon should get loaded on first visit.
+    * Enable/disable show level 30+ pokemon data.
 ```php
 $noPokemon = false;
 $enablePokemon = 'true';
+$noHighLevelData = false;
 ````
 * Pokemon Filter
     * Enable/disable if pokemon filter should be visible on the frontend.
