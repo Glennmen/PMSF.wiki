@@ -53,6 +53,12 @@ Add your PayPal donation url here, leave "" if you don't use PayPal donation.
 ```php
 $paypalUrl = "";
 ```
+### MOTD
+Add a message of the day popup. $motdContent can contain html code.
+```php
+$motdTitle = "Message of the Day";
+$motdContent = "This is an example MOTD<br>Do whatever you like with it.";
+```
 ## Frontend Settings
 ### Marker Settings
 With these settings you can choose what the default values will be when a user loads your map for the first time.
@@ -196,6 +202,13 @@ $notifyRaid = 5;
 ```php
 $noNotifySound = false;
 $notifySound = 'false';
+```
+* Notifiy Cries
+    * Enable/disable if notify cries option should be visible on frontend.
+    * Enable/disable notify cries default setting.
+```php
+$noCriesSound = false;
+$criesSound = 'false';
 ```
 ### Style Settings
 * Map Style
