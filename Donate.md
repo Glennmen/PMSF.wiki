@@ -5,4 +5,7 @@ I will put as much time as possible into this project and will always listen to 
 I have setup this page only because people where asking for a way to donate to me, I never expected that this would be asked for and I have no purpose of doing this for the money.
 
 * [PayPal](https://www.paypal.me/Glennmen)
-* Bitcoin: `3DQy43x6mDqbtTfSvU588X7ezarSUhXoj2 `
+* Bitcoin: `19ceUu36gyrZGQMAYAjx6ceX5gbbKhouve`
+* Bitcoin Cash: `1PcvFkGbekaotRKEj8bgfwLEyLbsfPNfxB`
+* Ethereum: `0xB9015eDD830383190BB4d129A6a8A172eD52C794`
+* Litecoin: `LhvcPKJZvvKHvgwnPPPuREsBzKRbaTnMuv`
