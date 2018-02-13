@@ -4,6 +4,7 @@ rewrite ^/raw_data$ /raw_data.php?$1 last;
 rewrite ^/gym_data$ /gym_data.php?$1 last;
 rewrite ^/motd_data$ /motd_data.php?$1 last;
 rewrite ^/(.*)map.common.js$ /static/js/map.common.php last;
+rewrite ^/weather_data$ /weather_data.php?$1 last;
 ```
 ### Example Config
 1. Replace DOMAINNAME with your domain (ex. github.com)
@@ -22,6 +23,7 @@ server {
     rewrite ^/gym_data$ /gym_data.php?$1 last;
     rewrite ^/motd_data$ /motd_data.php?$1 last;
     rewrite ^/(.*)map.common.js$ /static/js/map.common.php last;
+    rewrite ^/weather_data$ /weather_data.php?$1 last;
 
     #charset koi8-r;
 
