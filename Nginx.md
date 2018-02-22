@@ -3,8 +3,8 @@ Add the rewrite rules from nginx.example.conf to your server block
 rewrite ^/raw_data$ /raw_data.php?$1 last;
 rewrite ^/gym_data$ /gym_data.php?$1 last;
 rewrite ^/motd_data$ /motd_data.php?$1 last;
-rewrite ^/(.*)map.common.js$ /static/js/map.common.php last;
 rewrite ^/weather_data$ /weather_data.php?$1 last;
+rewrite ^/serviceWorker.min.js$ /static/dist/js/serviceWorker.min.js last;
 ```
 ### Example Config
 1. Replace DOMAINNAME with your domain (ex. github.com)
